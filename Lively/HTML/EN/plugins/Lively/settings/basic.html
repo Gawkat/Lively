@@ -1,0 +1,49 @@
+[% PROCESS settings/header.html %]
+
+	[% WRAPPER setting title="PLUGIN_LIVELY" %]
+		[% "PLUGIN_LIVELY_DESC" | string %]
+	[% END %]
+
+	[% WRAPPER setting title="PLUGIN_LIVELY_CHANNELS" desc="PLUGIN_LIVELY_CHANNELS_DESC" %]
+		<textarea name="channels" rows="8" cols="40" class="stdedit">[% channels | html %]</textarea>
+	[% END %]
+
+	[% FOREACH helper = ['streamlink', 'ffmpeg'] %]
+	[% status = helpers.$helper; prefKey = "pref_${helper}Path" %]
+	[% WRAPPER setting title="PLUGIN_LIVELY_PATH_${helper.upper}" desc="PLUGIN_LIVELY_PATH_DESC" %]
+		<input type="text" class="stdedit" name="pref_[% helper %]Path" id="pref_[% helper %]Path"
+			value="[% prefs.$prefKey | html %]" size="50" placeholder="[% "PLUGIN_LIVELY_AUTO_DETECT" | string %]" />
+		<br/>
+		[% IF status.path %]
+			&#10004; [% "PLUGIN_LIVELY_FOUND" | string %]: <code>[% status.path | html %]</code>
+			([% IF status.source == 'settings' %][% "PLUGIN_LIVELY_FROM_SETTINGS" | string %][% ELSE %][% "PLUGIN_LIVELY_AUTO_DETECTED" | string %][% END %])
+		[% ELSE %]
+			<strong>&#10008; [% "PLUGIN_LIVELY_NOT_FOUND" | string %]</strong>
+		[% END %]
+	[% END %]
+	[% END %]
+
+	[% WRAPPER setting title="PLUGIN_LIVELY_LOW_LATENCY" desc="PLUGIN_LIVELY_LOW_LATENCY_DESC" %]
+		<input type="checkbox" name="pref_lowLatency" id="pref_lowLatency" value="1" [% IF prefs.pref_lowLatency %]checked[% END %] />
+		<label for="pref_lowLatency">[% "PLUGIN_LIVELY_LOW_LATENCY" | string %]</label>
+	[% END %]
+
+	[% WRAPPER setting title="PLUGIN_LIVELY_OAUTH" desc="PLUGIN_LIVELY_OAUTH_DESC" %]
+		<input type="password" class="stdedit" name="oauthToken" id="oauthToken" value="" size="40" autocomplete="off"
+			placeholder="[% IF hasOauthToken %][% "PLUGIN_LIVELY_OAUTH_SAVED" | string %][% END %]" />
+		[% IF hasOauthToken %]
+		<br/>
+		[% IF oauthStatus.state == 'valid' %]
+			&#10004; [% "PLUGIN_LIVELY_OAUTH_VALID" | string(oauthStatus.login) | html %]
+		[% ELSIF oauthStatus.state == 'invalid' %]
+			<strong>&#10008; [% "PLUGIN_LIVELY_OAUTH_REJECTED" | string %]</strong>
+		[% ELSE %]
+			[% "PLUGIN_LIVELY_OAUTH_UNKNOWN" | string %]
+		[% END %]
+		<br/>
+		<input type="checkbox" name="clearOauthToken" id="clearOauthToken" value="1" />
+		<label for="clearOauthToken">[% "PLUGIN_LIVELY_OAUTH_CLEAR" | string %]</label>
+		[% END %]
+	[% END %]
+
+[% PROCESS settings/footer.html %]

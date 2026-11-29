@@ -1,0 +1,122 @@
+PLUGIN_LIVELY
+	EN	Lively
+
+PLUGIN_LIVELY_DESC
+	EN	Audio-only livestreams from Twitch, YouTube, Kick and other sites, played through Streamlink and ffmpeg.
+
+PLUGIN_LIVELY_OFFLINE
+	EN	The channel isn't live right now
+
+PLUGIN_LIVELY_OFFLINE_SHORT
+	EN	offline
+
+PLUGIN_LIVELY_NO_SUCH_CHANNEL
+	EN	channel not found
+
+PLUGIN_LIVELY_NO_CHANNELS
+	EN	No favourites yet. Use "Play a channel or link" or add some in the Lively settings.
+
+PLUGIN_LIVELY_LOOKUP_FAILED
+	EN	Couldn't check whether some channels are live. They're listed first and may still play.
+
+PLUGIN_LIVELY_PLAY_BY_NAME
+	EN	Play a channel or link...
+
+PLUGIN_LIVELY_INVALID_NAME
+	EN	That isn't a Twitch channel name, a YouTube @handle, or a valid http(s) link.
+
+PLUGIN_LIVELY_ADD_FAVOURITE
+	EN	Add to Lively favourites
+
+PLUGIN_LIVELY_ADDED
+	EN	Added %s to favourites
+
+PLUGIN_LIVELY_CHANNELS
+	EN	Favourites
+
+PLUGIN_LIVELY_CHANNELS_DESC
+	EN	One per line: a Twitch channel name, a twitch.tv, youtube.com/@handle or kick.com link, or any other link Streamlink supports.
+
+PLUGIN_LIVELY_INVALID_CHANNELS
+	EN	These lines weren't recognised and weren't saved:
+
+PLUGIN_LIVELY_PATH_STREAMLINK
+	EN	Streamlink path
+
+PLUGIN_LIVELY_PATH_FFMPEG
+	EN	ffmpeg path
+
+PLUGIN_LIVELY_PATH_DESC
+	EN	Leave empty to detect it automatically. Set a full path if the program isn't on the PATH of the user LMS runs as (for example /opt/streamlink/bin/streamlink).
+
+PLUGIN_LIVELY_AUTO_DETECT
+	EN	Detect automatically
+
+PLUGIN_LIVELY_FOUND
+	EN	Found
+
+PLUGIN_LIVELY_NOT_FOUND
+	EN	Not found. Twitch playback won't work until this is installed or its path is set.
+
+PLUGIN_LIVELY_FROM_SETTINGS
+	EN	from settings
+
+PLUGIN_LIVELY_AUTO_DETECTED
+	EN	detected automatically
+
+PLUGIN_LIVELY_LOW_LATENCY
+	EN	Low-latency mode
+
+PLUGIN_LIVELY_LOW_LATENCY_DESC
+	EN	Ask Twitch for low-latency playback, which keeps audio closer to real time. Turn it off if playback stutters.
+
+PLUGIN_LIVELY_OAUTH
+	EN	Twitch OAuth token (optional)
+
+PLUGIN_LIVELY_OAUTH_DESC
+	EN	With the token of a Twitch account that has Turbo or a subscription to the channel, Streamlink plays without ads. To get the token: sign in at twitch.tv, open the browser console (F12) and run: document.cookie.split("; ").find(c => c.startsWith("auth-token="))?.split("=")[1]. The token is stored on this server in the plugin preferences and in a private Streamlink config file, and is kept out of the LMS log. Anyone with access to the server's files can read it.
+
+PLUGIN_LIVELY_OAUTH_SAVED
+	EN	A token is saved. Type a new one to replace it.
+
+PLUGIN_LIVELY_OAUTH_VALID
+	EN	Twitch accepts this token (account: %s).
+
+PLUGIN_LIVELY_OAUTH_REJECTED
+	EN	Twitch rejected this token. It has expired or been revoked: get a new one, or remove it.
+
+PLUGIN_LIVELY_OAUTH_UNKNOWN
+	EN	Couldn't reach Twitch to check this token. See the server log for details.
+
+PLUGIN_LIVELY_OAUTH_CLEAR
+	EN	Remove the saved token
+
+PLUGIN_LIVELY_INVALID_TOKEN
+	EN	That doesn't look like a Twitch OAuth token, so it wasn't saved.
+
+PLUGIN_LIVELY_CONNECTING
+	EN	Connecting...
+
+PLUGIN_LIVELY_STREAM_FAILED
+	EN	Couldn't play the stream
+
+PLUGIN_LIVELY_ERR_NO_STREAMS
+	EN	No playable stream found. The channel may have just gone offline, or the stream is restricted.
+
+PLUGIN_LIVELY_ERR_AUTH
+	EN	Twitch rejected the OAuth token. Check or remove it in the Lively settings.
+
+PLUGIN_LIVELY_ERR_BLOCKED
+	EN	The site refused the stream (blocked or not available in this region).
+
+PLUGIN_LIVELY_ERR_UNSUPPORTED
+	EN	Streamlink doesn't support this link.
+
+PLUGIN_LIVELY_ERR_NETWORK
+	EN	Network error while connecting to the stream.
+
+PLUGIN_LIVELY_ERR_TIMEOUT
+	EN	The stream didn't start within 45 seconds.
+
+PLUGIN_LIVELY_COULDNT_PLAY
+	EN	Couldn't play: %s

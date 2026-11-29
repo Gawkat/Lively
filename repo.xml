@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<extensions>
+	<details>
+		<title lang="EN">Lively</title>
+	</details>
+	<plugins>
+		<plugin name="Lively" version="0.5.0" minTarget="9.0" maxTarget="*">
+			<title lang="EN">Lively</title>
+			<desc lang="EN">Audio-only livestreams from Twitch, YouTube, Kick and other sites, played through Streamlink and ffmpeg.</desc>
+			<creator>Gawkat</creator>
+			<category>musicservices</category>
+			<link>https://github.com/Gawkat/lively</link>
+			<icon>https://raw.githubusercontent.com/Gawkat/lively/main/Lively/HTML/EN/plugins/Lively/html/images/icon.png</icon>
+			<url>https://github.com/Gawkat/lively/releases/download/v0.5.0/Lively-0.5.0.zip</url>
+			<sha>9ee8b054ddf82f96b0e1cfb2dd068e0a359e077b</sha>
+		</plugin>
+	</plugins>
+</extensions>

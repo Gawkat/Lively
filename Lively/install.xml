@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<extensions>
+	<details>
+		<url>https://github.com/Gawkat/lively</url>
+	</details>
+	<id>c7a1e3b2-5f4d-4e8a-9b6c-1d2e3f4a5b6c</id>
+	<name>PLUGIN_LIVELY</name>
+	<module>Plugins::Lively::Plugin</module>
+	<version>0.5.0</version>
+	<description>PLUGIN_LIVELY_DESC</description>
+	<creator>Gawkat</creator>
+	<category>musicservices</category>
+	<type>2</type><!-- plugin -->
+	<icon>plugins/Lively/html/images/icon.png</icon>
+	<optionsURL>plugins/Lively/settings/basic.html</optionsURL>
+	<targetApplication>
+		<id>SlimServer</id>
+		<minVersion>9.0</minVersion>
+		<maxVersion>*</maxVersion>
+	</targetApplication>
+</extensions>
